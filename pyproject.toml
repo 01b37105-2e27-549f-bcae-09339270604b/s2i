@@ -1,0 +1,13 @@
+[project]
+name = "s2i"
+version = "4.2.5"
+description = "Surface Impact Identification (S2I) is a Python desktop tool for analyzing height-maps from peening processes. It allows interactive impact selection, extraction of topographic metrics, and instant visualization. Built with Pygame and NumPy, it supports Windows, macOS, and Linux for streamlined surface analysis."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.1",
+    "numpy>=2.2.4",
+    "plotly>=6.4.0",
+    "pygame-ce>=2.5.5",
+    "scipy>=1.16.1",
+]
